@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FrontEnd", "FrontEnd", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Gateway", "Gateway", "{45CDFCB9-F333-4169-8912-94D9C1E610F2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Integration", "Integration", "{10354C59-A15F-4E18-B62C-155DF7481FD8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{4DA1C49A-F079-4BC3-A4D4-E38EDC241C53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mango.Services.CouponAPI", "Mango.Services.CouponAPI\Mango.Services.CouponAPI.csproj", "{4984ADB7-D6EE-43CF-97B9-801F734ABAA2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mango.Web", "Mango.Web\Mango.Web.csproj", "{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4984ADB7-D6EE-43CF-97B9-801F734ABAA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4984ADB7-D6EE-43CF-97B9-801F734ABAA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4984ADB7-D6EE-43CF-97B9-801F734ABAA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4984ADB7-D6EE-43CF-97B9-801F734ABAA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4984ADB7-D6EE-43CF-97B9-801F734ABAA2} = {4DA1C49A-F079-4BC3-A4D4-E38EDC241C53}
+		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9B681DE-5961-4EA7-B245-9458EA1FDACD}
+	EndGlobalSection
+EndGlobal
