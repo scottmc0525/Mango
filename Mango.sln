@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mango.Services.CouponAPI", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mango.Web", "Mango.Web\Mango.Web.csproj", "{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mango.Services.AuthAPI", "Mango.Services.AuthAPI\Mango.Services.AuthAPI.csproj", "{CEC5ECF8-0630-4CB2-9AF2-3B21A51BB8B7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -29,6 +31,10 @@ Global
 		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEC5ECF8-0630-4CB2-9AF2-3B21A51BB8B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEC5ECF8-0630-4CB2-9AF2-3B21A51BB8B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEC5ECF8-0630-4CB2-9AF2-3B21A51BB8B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEC5ECF8-0630-4CB2-9AF2-3B21A51BB8B7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -36,6 +42,7 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{4984ADB7-D6EE-43CF-97B9-801F734ABAA2} = {4DA1C49A-F079-4BC3-A4D4-E38EDC241C53}
 		{010ED79C-43B2-46FD-A187-B8DDFC7A0BB9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{CEC5ECF8-0630-4CB2-9AF2-3B21A51BB8B7} = {4DA1C49A-F079-4BC3-A4D4-E38EDC241C53}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {B9B681DE-5961-4EA7-B245-9458EA1FDACD}
